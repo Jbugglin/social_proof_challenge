@@ -1,0 +1,23 @@
+
+body
+main
+.info-head-section
+.info-head-section h1
+.info-head-section p
+
+.star-review-section
+.rating
+.rating .star-img
+.star-img img
+.rating .rating-info
+
+.user-testimony-section
+.user-testimony
+.user-testimony .user-info
+.user-info img
+.user-testimony .user-name
+.user-testimony .user-classification
+.user-testimony .testimony
+
+footer
+footer .attribution

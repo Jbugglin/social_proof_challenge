@@ -1,0 +1,107 @@
+:root {
+    --very-dark-magenta-pri: hsl(300, 43%, 22%);
+    --soft-pink-pri: hsl(333, 80%, 67%);
+    --dark-grayish-magenta-neu: hsl(303, 10%, 53%);
+    --light-grayish-magenta-neu: hsl(300, 24%, 96%);
+    --white-neu: hsl(0, 0%, 100%);
+
+    --heavy-weight: 700;
+    --middle-weight: 500;
+    --light-weight: 400;
+}
+
+*,
+*::after,
+*::before {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+html, body {
+    width: 100dvw;
+    height: 100dvh;
+}
+
+body{
+    background-color: var(--white-neu);
+}
+
+main {
+    padding: 4rem 2rem;
+    border: 1px solid black;
+}
+
+.info-head-section, 
+.star-review-section,
+.rating-info {
+    text-align: center;
+}
+
+.info-head-section h1 {
+    color: var(--very-dark-magenta-pri);
+    font-weight: var(--heavy-weight);
+}
+
+.info-head-section p {
+    color: var(--dark-grayish-magenta-neu);
+    font-weight: var(--light-weight);
+    line-height: 1.5;
+}
+
+.rating {
+    background-color: var(--light-grayish-magenta-neu);
+    margin: 0.75rem 0rem;
+    padding: 0.75rem;
+}
+
+.star-review-section {
+    width: 100%;
+    height: fit-content;
+    margin: 2.5rem auto;
+}
+
+.rating .rating-info {
+    color: var(--very-dark-magenta-pri);
+    font-weight: var(--heavy-weight);
+}
+
+.rating, 
+.user-testimony {
+    border-radius: 0.4rem;
+}
+
+.user-testimony {
+    background-color: var(--very-dark-magenta-pri);
+    padding: 1.5rem;
+    margin: 1rem auto;
+}
+
+.user-testimony .user-info {
+    width: 100%;
+    display: flex;
+}
+
+.user-testimony .user {
+    margin: auto 1rem;
+    font-weight: var(--heavy-weight);
+}
+
+.user .user-name {
+    color: var(--white-neu);
+}
+
+.user .user-classification {
+    color: var(--soft-pink-pri);
+}
+
+.user-testimony img {
+    border-radius: 100%;
+    width: 40px;
+    height: 40px;
+}
+
+.testimony {
+    color: var(--light-grayish-magenta-neu);
+    margin: 0.75rem 0rem;
+}
